@@ -1,0 +1,8 @@
+package com.alexronce.incidentapi.model;
+
+public enum Severity {
+LOW,
+MEDIUM,
+HIGH,
+CRITICAL
+}
